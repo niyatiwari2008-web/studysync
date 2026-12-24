@@ -1,32 +1,54 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+  # 🚀 StudySync
 
-Currently, two official plugins are available:
+### Study Smart. Level Up. Repeat.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 About the Project
 
-## React Compiler
+StudySync is a gamified study productivity platform designed to make learning more engaging, interactive, and rewarding.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+It helps students stay consistent with their studies through gamification, academic tracking, AI-powered learning assistance, and friendly competition.
 
-## Expanding the Oxlint configuration
+The goal is to transform everyday studying into an enjoyable experience where students can track their progress, complete challenges, and celebrate achievements.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## ✨ Features
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+- **XP & Level System:** Earn experience points by completing study activities.
+- **Daily Quests:** Complete daily learning challenges and build consistent study habits.
+- **AI-Powered Explanations:** Understand difficult concepts with simplified AI-assisted explanations.
+- **Attendance Tracker:** Track attendance and monitor academic consistency.
+- **GPA Predictor:** Estimate academic performance and keep track of GPA goals.
+- **Friend Competition:** Compete with friends and stay motivated.
+- **Badges & Achievements:** Unlock rewards for reaching milestones.
+- **Memes & Rewards:** Make studying more interactive and enjoyable.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🛠️ Development Tools
+
+- **Antigravity:** Main development environment.
+- **AI Assistance:** Used for development support, feature implementation, and problem-solving.
+- **Vite:** Project build tool (if used in the project).
+
+## 🎯 Project Objective
+
+To encourage students to develop consistent study habits by combining productivity tools, academic tracking, gamification, and interactive learning experiences.
+
+## 💡 What Makes StudySync Different?
+
+StudySync brings together academic productivity and gamification in one platform. Instead of treating studying as a routine task, it turns learning progress into an interactive experience with challenges, rewards, achievements, and friendly competition.
+
+## 👩‍💻 Development
+
+Developed as a solo hackathon project for **LevelUp Campus Thapar WASP**, with AI assistance using Antigravity.
+
+## 🌱 Future Scope
+
+- Improved AI-powered personalized learning.
+- More interactive study challenges.
+- Enhanced student performance analytics.
+- Additional gamification features.
+- Collaborative study rooms.
+
+---
+
+### StudySync
+**Learn Consistently. Stay Motivated. Level Up!**
